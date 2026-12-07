@@ -1,0 +1,8 @@
+ALTER TABLE exports ADD COLUMN quality TEXT;
+ALTER TABLE exports ADD COLUMN width INTEGER;
+ALTER TABLE exports ADD COLUMN height INTEGER;
+ALTER TABLE exports ADD COLUMN duration REAL;
+ALTER TABLE exports ADD COLUMN size_bytes INTEGER;
+ALTER TABLE exports ADD COLUMN fast_path INTEGER NOT NULL DEFAULT 0;
+ALTER TABLE exports ADD COLUMN job_id TEXT;
+CREATE INDEX IF NOT EXISTS idx_exports_project ON exports(project_id);

@@ -1,0 +1,8 @@
+[project]
+name = "clipship"
+version = "0.1.0"
+description = "Clip & Ship - local-first video editor and publisher"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
